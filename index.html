@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScript For Loop Practice</title>
+<style>
+    body{
+        font-family:'Poppins',sans-serif;
+        background:#1e1e2f;
+        color:#fff;
+        padding:30px;
+    }
+    h1{text-align:center;color:#00AEEF;margin-bottom:20px;}
+    .output{
+        background:#2d2d44;
+        padding:20px;
+        border-radius:10px;
+        margin:15px 0;
+        white-space:pre-line;
+        border-left:4px solid #00AEEF;
+    }
+    .title{color:#FFC107;font-weight:bold;margin-bottom:5px;}
+</style>
+</head>
+<body>
+
+<h1>🔁 JavaScript For Loop Practice Questions</h1>
+<div id="results"></div>
+
+<script>
+    let output = document.getElementById('results');
+
+    function addResult(title, result){
+        output.innerHTML += `<div class="output"><div class="title">${title}</div>${result}</div>`;
+        console.log(`=== ${title} ===\n${result}\n`);
+    }
+
+    // ===== BASIC QUESTIONS =====
+
+    // 1. Print numbers from 1 to 10
+    let q1 = "";
+    for(let i=1; i<=10; i++){
+        q1 += i + " ";
+    }
+    addResult("1. Numbers from 1 to 10", q1);
+
+    // 2. Print numbers from 10 to 1
+    let q2 = "";
+    for(let i=10; i>=1; i--){
+        q2 += i + " ";
+    }
+    addResult("2. Numbers from 10 to 1", q2);
+
+    // 3. Print numbers from 1 to 20
+    let q3 = "";
+    for(let i=1; i<=20; i++){
+        q3 += i + " ";
+    }
+    addResult("3. Numbers from 1 to 20", q3);
+
+    // 4. Print all even numbers from 1 to 20
+    let q4 = "";
+    for(let i=1; i<=20; i++){
+        if(i % 2 === 0){
+            q4 += i + " ";
+        }
+    }
+    addResult("4. Even numbers from 1 to 20", q4);
+
+    // 5. Print all odd numbers from 1 to 20
+    let q5 = "";
+    for(let i=1; i<=20; i++){
+        if(i % 2 !== 0){
+            q5 += i + " ";
+        }
+    }
+    addResult("5. Odd numbers from 1 to 20", q5);
+
+    // 6. Print numbers divisible by 5 from 1 to 50
+    let q6 = "";
+    for(let i=1; i<=50; i++){
+        if(i % 5 === 0){
+            q6 += i + " ";
+        }
+    }
+    addResult("6. Numbers divisible by 5 from 1 to 50", q6);
+
+    // 7. Print "Hello World" 10 times
+    let q7 = "";
+    for(let i=1; i<=10; i++){
+        q7 += `Hello World ${i}\n`;
+    }
+    addResult("7. Print Hello World 10 times", q7);
+
+    // 8. Print your name 5 times
+    let name = "Ali"; // Apna naam yahan likh do
+    let q8 = "";
+    for(let i=1; i<=5; i++){
+        q8 += `${name}\n`;
+    }
+    addResult("8. Print your name 5 times", q8);
+
+    // 9. Find the sum of numbers from 1 to 10
+    let sum1 = 0;
+    for(let i=1; i<=10; i++){
+        sum1 += i;
+    }
+    addResult("9. Sum of numbers from 1 to 10", `Sum = ${sum1}`);
+
+    // 10. Find the sum of numbers from 1 to 100
+    let sum2 = 0;
+    for(let i=1; i<=100; i++){
+        sum2 += i;
+    }
+    addResult("10. Sum of numbers from 1 to 100", `Sum = ${sum2}`);
+
+    // ===== MULTIPLICATION TABLE QUESTIONS =====
+
+    // 11. Print the table of 2
+    let q11 = "";
+    for(let i=1; i<=10; i++){
+        q11 += `2 x ${i} = ${2*i}\n`;
+    }
+    addResult("11. Table of 2", q11);
+
+    // 12. Print the table of 5
+    let q12 = "";
+    for(let i=1; i<=10; i++){
+        q12 += `5 x ${i} = ${5*i}\n`;
+    }
+    addResult("12. Table of 5", q12);
+
+    // 13. Print the table of 10
+    let q13 = "";
+    for(let i=1; i<=10; i++){
+        q13 += `10 x ${i} = ${10*i}\n`;
+    }
+    addResult("13. Table of 10", q13);
+
+    // 14. Ask the user for a number and print its table
+    let userNum = parseInt(prompt("Enter a number to print its table:"));
+    let q14 = "";
+    if(!isNaN(userNum)){
+        for(let i=1; i<=10; i++){
+            q14 += `${userNum} x ${i} = ${userNum*i}\n`;
+        }
+    } else {
+        q14 = "Invalid number entered!";
+    }
+    addResult("14. Table of user input number", q14);
+
+    // 15. Print tables from 1 to 5
+    let q15 = "";
+    for(let i=1; i<=5; i++){
+        q15 += `--- Table of ${i} ---\n`;
+        for(let j=1; j<=10; j++){
+            q15 += `${i} x ${j} = ${i*j}\n`;
+        }
+        q15 += "\n";
+    }
+    addResult("15. Tables from 1 to 5", q15);
+
+</script>
+
+</body>
+</html>
